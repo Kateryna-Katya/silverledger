@@ -39,3 +39,49 @@ font-family: "Work Sans", sans-serif;
 font-size: 76px;
 }  
 }
+/* Game Premise */
+.about-section{
+background: #1b241d;
+}
+.about-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+.about-subtitle{
+font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 1.25;
+    color: #f5f2ec;
+    text-align: left;
+    margin-bottom: 16px;
+}
+.about-text{
+font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #c3c8c1;
+    text-align: left;
+}
+@media only screen and (min-width: 1440px) {
+ .about-container{
+    padding-top: 96px;
+    padding-bottom: 96px;
+flex-direction: row;
+justify-content: center;
+gap: 48px;
+}
+.about-wrapper{
+    width: 524px;
+}
+.about-wrapper .title-container{
+    justify-content: start;
+}
+.about-img{
+width: 528px;
+    height: 480px;
+}
+}
