@@ -1,0 +1,41 @@
+.home-section{
+    background-image: url("/img/home/mob.png");
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: 100% 760px;
+    height: 850px;
+}
+.home-wrapper{
+    margin-top: 346px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+.home-title{
+font-family: "Work Sans", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 1.05;
+    text-align: center;
+    color: #f5f2ec;
+}
+.home-text{
+    font-size: 22px;
+    line-height: 1.4;
+}
+@media only screen and (min-width: 1440px) {
+ .home-section{
+    background-image: url("/img/home/desk.png");
+    height: 834px;
+}
+.home-wrapper{
+    margin-top: 230px;
+    width: 872px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.home-title{
+font-size: 76px;
+}  
+}
