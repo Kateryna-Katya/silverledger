@@ -211,3 +211,68 @@ padding: 24px 40px;
     text-align: center;
 }
 }
+/* The Flow */
+.flow-section{
+background: #1b241d;
+}
+.flow-title{
+font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 1.25;
+    text-align: center;
+    color: #f5f2ec;
+    margin-bottom: 48px;
+}
+.flow-list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.flow-item{
+width: 343px;
+    height: 170px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.flow-item-wrapper{
+border: 2px solid #2f383b;
+    border-radius: 12px;
+    padding: 13px 0px 14px;
+    width: 64px;
+    height: 64px;
+background: #353f42;
+display: flex;
+align-items: center;
+justify-content: center;
+font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.33333;
+    text-align: center;
+    color: #c05f4e;
+}
+.flow-item-title{
+    margin-top: 24px;
+font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.33333;
+    text-align: center;
+    color: #e2c39b;
+    margin-bottom: 8px;
+}
+@media only screen and (min-width: 1440px) {
+.flow-title{
+margin-bottom: 80px;
+}
+.flow-list{
+flex-direction: row;
+justify-content: center;
+}
+.flow-item{
+width: 240px;
+}   
+}
