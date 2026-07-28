@@ -314,6 +314,48 @@ flex-wrap: wrap;
 }
 .visual-item-title{
     margin-top: 16px;
+}   
 }
-   
+/* Get in Touch */
+.contact-wrapper{
+border: 1px solid #2f383b;
+    border-radius: 6px;
+    padding:86px 48px;
+    width: 343px;
+    height: 320px;
+box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.25);
+    background: #1f2527;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.contact-title{
+margin-top: 8px;
+font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 1.25;
+    text-align: center;
+    color: #f5f2ec;
+    margin-bottom: 24px;
+}
+.contact-link{
+border-radius: 4px;
+    padding: 12px 24px;
+    width: 232px;
+    height: 48px;
+background: #c05f4e;
+font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #e2c39b;
+}
+@media only screen and (min-width: 1440px) {
+.contact-wrapper{
+width: 846px;
+    height: 320px;
+    margin-left: auto;
+    margin-right: auto;
+}  
 }
